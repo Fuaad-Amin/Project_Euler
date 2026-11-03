@@ -1,0 +1,52 @@
+
+name: Rename Project Euler Files
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rename files
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+
+          for file in Path(".").glob("Problem *.py"):
+              match = re.fullmatch(r"Problem (\d+)\.py", file.name)
+              if not match:
+                  continue
+
+              number = int(match.group(1))
+              new = file.with_name(f"Problem {number:03d}.py")
+
+              if new != file:
+                  if new.exists():
+                      raise RuntimeError(f"File already exists: {new}")
+                  subprocess.run(
+                      ["git", "mv", str(file), str(new)],
+                      check=True
+                  )
+          PY
+
+      - name: Commit changes
+        run: |
+          if git diff --cached --quiet; then
+            echo "No files need renaming."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git commit -m "Rename Euler files numerically"
+          git push
