@@ -26,6 +26,7 @@ numbers="""
 
 grid = [list(map(int, row.split())) for row in numbers.strip().splitlines()]
 
+# Here we consider every direction we can multiply and get the 4 numbers. This method is pretty brute force-y but still incredibly fast for python. It was not especially hard considering edge cases as I just had to return "0"
 
 def multiply_down(i,j):
     if i + 4 > len(grid):
@@ -55,6 +56,8 @@ for i,j in itertools.product(range(20), repeat=2):
     down_left=multiply_down_left(i,j)
     right = multiply_right(i,j)
     down = multiply_down(i,j)
+
+    # After we find the winner in each direction given the point, we then compare it to the given winning product provided
 
     winner = max(down_right, down_left, right, down)
     if highest_prod < winner:

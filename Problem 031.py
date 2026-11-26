@@ -1,3 +1,5 @@
+# This solution recursively counts the ways to make 200 pence by either excluding or including the current coin denomination, using memoization to avoid redundant computations.
+
 coins = [1, 2, 5, 10, 20, 50, 100, 200]
 
 cache = {}
@@ -16,7 +18,7 @@ def count(n, k):
 
 print(count(200, 7))
 
-
+# The following solution used a generating function and prints the result of multiplying all the polynomials together. The resulting polynomial will have the answer as the coefficient of the x^200 term
 
 # from sympy import symbols, expand
 

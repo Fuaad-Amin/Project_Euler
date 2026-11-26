@@ -1,3 +1,5 @@
+# Again we're using memoization to calculate all the fibonacci numbers until one has over 1000 digits
+
 cache = {1:1, 2:1}
 
 def fib(n):

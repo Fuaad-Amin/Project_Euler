@@ -2,6 +2,8 @@ nums ="""73167176531330624919225119674426574742355349194934969835203127745063262
 
 from math import prod
 
+# The following code moves a window of length 13 across the string and updates the maximum
+
 max = 0
 for i in range(len(nums)):
     if (i + 13) > len(nums):

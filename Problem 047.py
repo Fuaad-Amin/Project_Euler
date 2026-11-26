@@ -1,3 +1,5 @@
+# My solution implements a modified Sieve of Eratosthenes, incrementing the distinct prime factor count of every multiple of each prime rather than marking composites. Once these counts are precomputed, I perform a linear search for the first four consecutive integers whose factor counts are all exactly four, avoiding repeated prime factorizations.
+
 N = 200000
 factors = [0] * (N + 1)
 

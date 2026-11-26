@@ -1,3 +1,5 @@
+# This was another brute force method. Although I do wish I considered using more modular arithmetic to eliminate more options.
+
 days_per_month = [31,28,31,30,31,30,31,31,30,31,30,31]
 days_per_month_leap_year = [31,29,31,30,31,30,31,31,30,31,30,31]
 

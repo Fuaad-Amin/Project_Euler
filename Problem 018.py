@@ -1,3 +1,5 @@
+# we combine two rows by looking below and seeing which one results in the bigger paths. Then we do this until there is only one row left
+
 numbers="""
 75
 95 64

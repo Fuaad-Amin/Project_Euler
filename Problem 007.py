@@ -1,4 +1,4 @@
-# I deadass just looked up the 10001th prime
+# I literally just looked up the 10001th prime and used that. But here is some code that will provide anyways
 
 import math
 

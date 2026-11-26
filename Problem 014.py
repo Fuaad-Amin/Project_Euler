@@ -1,3 +1,5 @@
+# Here we use a memoization technique that does the collatz sequence for every number below one million and counts the amount of steps. If we see a number already seen before then we stop counting and add that to the remaining count. For example since 13 takes 10 terms, then we easily know that 26 takes 11 terms.
+
 cache = {}
 def collatz(n):
     if n in cache:
@@ -21,24 +23,3 @@ def collatz(n):
 for i in range(2,1000000):
     (collatz(i))
 print(f"{max(cache, key=cache.get)},{max(cache.values())}")
-
-
-# cache = {}
-
-# def collatz(n):
-#     path = []
-#     while n not in cache:
-#         path.append(n)
-#         if n % 2:
-#             n = 3*n + 1
-#         else:
-#             n //= 2
-#     count = cache[n]
-#     for x in reversed(path):
-#         count += 1
-#         cache[x] = count
-#     return count
-
-# for i in range(2,1000000):
-#     (collatz(i))
-# print(f"{max(cache, key=cache.get)},{max(cache.values())}")

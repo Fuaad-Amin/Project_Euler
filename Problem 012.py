@@ -1,5 +1,7 @@
 import math
 
+# We have a function that counts the amount of divisors and a function that provides the n'th triangular number and than iterates. There's definitely a simpler way if we consider the number of factors i and i+1 have. But brute force works too
+
 def count_divisors(n):
     if n <= 0:
         return 0

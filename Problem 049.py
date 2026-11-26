@@ -1,15 +1,20 @@
 from sympy import isprime
 import itertools
 
+# Here, the code groups four-digit primes by their digit permutations and uses a two-pointer algorithm to search for arithmetic progressions
+
+# Generate all unique digit permutations
 def get_permutations_builtin(string):
     return list(set(''.join(p) for p in itertools.permutations(string)))
 
+# Check for a three-term arithmetic sequence
 def exists_sequence(nums):
     if len(nums)<3:
         return False
     nums.sort()
     n=len(nums)
 
+    # Fix the middle term and initialize two pointers
     for j in range(1, n-1):
         i = j-1
         k = j+1
@@ -25,6 +30,7 @@ def exists_sequence(nums):
                 i-=1
     return False
 
+# Iterate through four-digit prime numbers
 for i in range(1000, 9999):
     if isprime(i) == False:
         continue

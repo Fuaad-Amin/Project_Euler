@@ -1,5 +1,7 @@
 from math import isqrt
 
+# The code generates the first 10000 pentagonal numbers and searches for pairs whose sum and difference are both pentagonal. Yeah it's slow and not at all optimal, but I'd hate to pass off the main solution as my own
+
 def is_pentagonal(x):
     r = isqrt(24*x + 1)
     return r*r == 24*x + 1 and r % 6 == 5

@@ -1,3 +1,5 @@
+# I found this wonderful implementation on the OEIS and I had to use it.
+
 from sympy import n_order, multiplicity
 
 def A007732(n):

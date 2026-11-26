@@ -100,6 +100,7 @@ numbers="""37107287533902102798797998220837590246510135740250
 53503534226472524250874054075591789781264330331690
 """
 
+# The following takes the first 10 digits of each number, takes their sum, then takes the first 10 digits of the sum. This is more of a programming test rather than a math puzzle. Not sure how this even managed to get past level zero
 
 grid = [list(map(int, row.split())) for row in numbers.strip().splitlines()]
 

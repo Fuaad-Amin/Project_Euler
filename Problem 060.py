@@ -1,3 +1,5 @@
+# It was interesting to see that only a handful of people had a graph theory approach. I'm confident with some clever optimizations I could even bring it down to under a second, say by not checking the whole graph every time a new node gets introduced, but I think 13 seconds is pretty good.
+
 import networkx as nx
 from sympy import isprime
 from sympy import sieve

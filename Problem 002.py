@@ -1,3 +1,6 @@
+
+# Below we have a botched memoization technique where I used an array instead of a dictionary... Not sure why I did that but it works 
+
 Fibs=[1,1]
 
 def Calc_fib(n):

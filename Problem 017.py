@@ -1,3 +1,5 @@
+# While I could just add a number for each word instead of doing the conversion from numbers to letters, I think I was able to keep much more organized here.
+
 ones=["","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen"]
 tens=["","","twenty","thirty","forty","fifty","sixty","seventy","eighty","ninety",]
 

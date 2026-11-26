@@ -1,3 +1,5 @@
+# See problem 18
+
 numbers="""
 59
 73 41

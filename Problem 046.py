@@ -1,3 +1,5 @@
+# The solution rearranges Goldbach's other conjecture into p=n-2*k^2m, allowing me to test the primality of the remainder rather than generate possible primes
+
 from sympy import isprime
 from math import isqrt
 from itertools import count
