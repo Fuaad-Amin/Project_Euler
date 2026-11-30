@@ -1,5 +1,7 @@
 from itertools import combinations
 
+# So this is a fairly clever brute force method that I'm proud of. We consider 6 and 9 to be equal and then if we can't make certain numbers, we replace the 9s with 6s. Notice in the "all_squares" array we have 19 and 39 instead of 16 and 36.
+
 all_squares = ["01", "04", "09", "19", "25", "39", "49", "94", "81"]
 
 def has_number(dice_pair,number):
